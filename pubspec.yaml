@@ -1,0 +1,41 @@
+name: smart_attendance
+description: "Smart Attendance App Using QR Code"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # 🔹 FIREBASE PACKAGES
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.0
+  cloud_firestore: ^4.15.0
+
+  fl_chart: ^0.66.2
+
+  # 🔹 QR CODE PACKAGES
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^7.1.4
+
+
+  # 🔹 UI / FONTS
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+
+permission_handler: ^11.0.0
